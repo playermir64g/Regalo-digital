@@ -26,6 +26,7 @@ const photos = [
     { src: 'Imagenes/Espuma.jpeg', caption: 'Somos esos que hacen especial lo simple.', date: '2026' },
     { src: 'Imagenes/Mia.jpeg', caption: 'Somos diferentes…', date: '2026' },
     { src: 'Imagenes/Ella.jpeg', caption: '…pero inseparables.', date: '2026' },
+    { src: 'Imagenes/navidad.jpeg', caption: 'Gracias por seguirme en mis locuras y no pensar que soy raro', date: '2026' },
 ];
 
 document.addEventListener('DOMContentLoaded', function() {
